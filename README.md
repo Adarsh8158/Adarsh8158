@@ -1,58 +1,39 @@
-# Hi 👋, I'm Adarsh Yadav
+# Hi, I'm Adarsh Yadav 👋
 
-### Data Science Student | Python • SQL • Machine Learning
-
-I'm a BSc Data Science student interested in turning data into useful insights
-and building practical machine learning solutions.
-
-Currently learning and working with:
-- Python
-- SQL
-- Pandas & NumPy
-- Data Visualization
-- Machine Learning
-- Power BI
-
-## 🚀 Featured Projects
-
-### 💳 Credit Card Fraud Detection
-Machine learning classification project for detecting potentially fraudulent
-credit card transactions.
-
-**Tools:** Python, Pandas, Scikit-learn, Matplotlib
-
-### 🛒 Market Basket Analysis
-Association rule mining project using the Apriori algorithm to discover
-frequently purchased product combinations.
-
-**Tools:** Python, Pandas, MLxtend, Matplotlib
-
-### 🏠 House Price Prediction
-Multiple Linear Regression project for predicting house prices using
-property-related features.
-
-**Tools:** Python, Pandas, Scikit-learn, Matplotlib
+🎓 Data Science Student  
+💻 Python | SQL | Machine Learning | Tableau  
+📊 Interested in Data Science, Machine Learning, and Data Analytics
 
 ## 🛠️ Skills
 
-**Languages:** Python, SQL
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Excel
+- **Data Visualization:** Matplotlib, Seaborn, Tableau
+- **Machine Learning:** Scikit-learn, Regression, Classification, NLP, Feature Engineering
+- **Tools:** Git, GitHub, Jupyter Notebook
 
-**Data Analysis:** Pandas, NumPy, Matplotlib
+## 🚀 Featured Projects
 
-**Machine Learning:** Scikit-learn, Regression, Classification
+### 🎮 Game Recommendation System
+Content-based game recommendation system using CountVectorizer, Cosine Similarity, and Flask.
 
-**Data Visualization:** Power BI, Matplotlib
+### 💳 Credit Card Fraud Detection
+Machine learning project for detecting fraudulent transactions using classification techniques and imbalanced-data evaluation.
 
-**Tools:** Jupyter Notebook, Git, GitHub
+### 🐦 Twitter Sentiment Analysis
+NLP-based sentiment classification using TF-IDF and Logistic Regression.
+
+### 📊 GitHub Developer Report Card
+GitHub profile analysis application using the GitHub API, data visualization, and automated reporting.
 
 ## 📚 Currently Learning
 
-- Machine Learning
 - Statistics & Probability
+- Advanced Machine Learning
 - Feature Engineering
-- Data Science Projects
+- Deep Learning
 
-## 📫 Connect With Me
+## 🔗 Connect With Me
 
-- LinkedIn: [Adarsh Yadav](YOUR-LINKEDIN-URL)
-- GitHub: [Adarsh8158](https://github.com/Adarsh8158)
+- [LinkedIn](https://www.linkedin.com/in/adarsh-yadav-49225140b/)
+- [GitHub](https://github.com/Adarsh8158)
