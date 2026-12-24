@@ -104,7 +104,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adarsh8158&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="GitHub Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adarsh8158&theme=tokyonight" alt="GitHub Profile Summary & Activity" />
 </div>
 
 ---
